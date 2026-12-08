@@ -1,0 +1,25 @@
+-- Clears the float and string stack
+sccran
+fccran
+
+-- Append phoneme sets to the string stack.
+ca
+to
+jne
+du
+do
+
+-- Summons the spirit of Sadako by painting all popped phonemes as red.
+mpx
+sccran
+
+-- Append integers to the integer stack, the eventual goal is to append generated floats to the float stack.
+8
+7
+5
+-3
+fenclg
+
+-- Final stack clearing
+sccran
+fccran
